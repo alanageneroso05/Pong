@@ -156,10 +156,38 @@ na pasta do projeto e execute:
 dotnet run --project Pong.csproj
 ```
 
+
 ## Capturas de tela
 
-As capturas de tela da aplicação serão adicionadas
-nesta seção.
+### Tela inicial
+
+![Tela inicial](imagens/tela-inicial.png)
+
+### Partida em andamento
+
+![Partida em andamento](imagens/partida.png)
+
+### Jogo pausado
+
+![Jogo pausado](imagens/pausa.png)
+
+### Tela de vitória
+
+![Tela de vitória](imagens/vitoria.png)
+
+### Programação concorrente
+
+Visualização da thread responsável pela lógica do jogo
+na janela de depuração do Visual Studio.
+
+![Thread do Jogo](imagens/threads.png)
+
+### Estrutura do projeto
+
+Organização das classes e dos arquivos da aplicação.
+
+![Estrutura do projeto](imagens/estrutura-projeto.png)
+
 
 ## Vídeo demonstrativo
 
