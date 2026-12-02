@@ -191,8 +191,7 @@ Organização das classes e dos arquivos da aplicação.
 
 ## Vídeo demonstrativo
 
-O link para o vídeo demonstrativo será disponibilizado
-nesta seção.
+▶️ [Assistir à demonstração do Ponong](https://drive.google.com/file/d/1QWgG3Msay_Fy4p5mOT7voreHzyoGnIgu/view?usp=sharing)
 
 ## Informações acadêmicas
 
